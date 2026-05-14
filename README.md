@@ -86,7 +86,7 @@ The app includes a disclaimer stating it is a decision-support tool, not financi
 
 ---
 
-## Artifact Snapshot
+## Artifact Snapshot and Demo Recording
 
 **Advisor Dashboard** — users input macro and micro data and receive side-by-side Baseline vs. CoT results:
 
@@ -111,6 +111,8 @@ The app includes a disclaimer stating it is a decision-support tool, not financi
 |                           |   |  Step 4: Recommendation   |
 |                           |   |  Rec: Floating-rate Notes |
 +---------------------------+   +---------------------------+
+
+Recording: https://youtu.be/5mGfB14qbzM
 ```
 
 **Evaluation Suite** — runs all 10 scenarios and displays a scorecard:
